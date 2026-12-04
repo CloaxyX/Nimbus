@@ -2,6 +2,8 @@
 
 Стильный форк V2RayNG с поддержкой динамических цветов Material 3 (Material You)
 
+<img width="1440" height="2915" alt="28748" src="https://github.com/user-attachments/assets/bf1bd824-0a85-4cf4-ae2c-8859f128b636" />
+
 ---
 
 💡 О проекте
